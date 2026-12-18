@@ -1,52 +1,753 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="be dope. is the screen time awareness app. See where your time goes, win hours back and compete with friends. Real life > Reel life.">
+<meta property="og:title" content="be dope.">
+<meta property="og:description" content="The screen time awareness app. Out now on iPhone.">
+<meta property="og:image" content="https://getbedope.app/img/8000b61c4567751f16bbcb8bded1fd06.png">
+<meta name="theme-color" content="#050705">
+<link rel="icon" href="img/8000b61c4567751f16bbcb8bded1fd06.png">
+<link rel="apple-touch-icon" href="img/8000b61c4567751f16bbcb8bded1fd06.png">
 <title>be dope. | Real life &gt; Reel life</title>
-<meta name="description" content="be dope. helps you reclaim your time from scrolling, focus on your goals and live the life you're always scrolling through.">
-<meta name="theme-color" content="#0B0B0B">
-<style>
-  :root { --bg:#0B0B0B; --lime:#B8FF3C; --text:#FFFFFF; --muted:#A3A3A3; --line:rgba(184,255,60,.35); }
-  * { box-sizing:border-box; margin:0; padding:0; }
-  html,body { background:var(--bg); color:var(--text); font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Helvetica Neue",Arial,sans-serif; }
-  body { min-height:100vh; display:flex; flex-direction:column; align-items:center;
-         background: radial-gradient(ellipse 70% 45% at 50% 110%, rgba(184,255,60,.16), transparent 70%), var(--bg); }
-  main { flex:1; width:100%; max-width:640px; padding:96px 24px 48px; text-align:center; }
-  .ring { width:132px; height:132px; margin:0 auto 36px; border-radius:50%; border:3px solid var(--lime);
-          box-shadow:0 0 28px rgba(184,255,60,.35); display:flex; align-items:center; justify-content:center; }
-  .ring span { font-size:22px; font-weight:700; letter-spacing:-.02em; }
-  h1 { font-size:clamp(44px,10vw,72px); font-weight:800; letter-spacing:-.04em; line-height:1; }
-  .dot { color:var(--lime); }
-  .tag { margin-top:18px; font-size:20px; color:var(--muted); }
-  .tag b { color:var(--text); font-weight:600; }
-  p.lead { margin:28px auto 0; max-width:480px; font-size:17px; line-height:1.6; color:#D4D4D4; }
-  .cta { display:inline-block; margin-top:40px; padding:16px 30px; border-radius:999px; background:var(--lime);
-         color:#0B0B0B; font-weight:700; font-size:17px; text-decoration:none; }
-  .cta:hover { filter:brightness(1.08); }
-  .give { margin:56px auto 0; max-width:480px; padding:22px 24px; border:1px solid var(--line); border-radius:22px;
-          font-size:15px; line-height:1.6; color:#D4D4D4; }
-  .give strong { color:var(--text); }
-  footer { width:100%; max-width:640px; padding:32px 24px 48px; display:flex; flex-wrap:wrap; gap:12px 28px;
-           justify-content:center; font-size:14px; color:var(--muted); }
-  footer a { color:var(--muted); text-decoration:none; }
-  footer a:hover { color:var(--text); }
-</style>
+<script src="./support.js"></script>
 </head>
 <body>
-<main>
-  <div class="ring" aria-hidden="true"><span>be dope<span class="dot">.</span></span></div>
-  <h1>be dope<span class="dot">.</span></h1>
-  <p class="tag"><b>Real life &gt; Reel life</b></p>
-  <p class="lead">See where your time really goes, win your hours back, and put them toward your goals. Track your Dope Score, lock in, and compete with friends in Circles.</p>
-  <a class="cta" href="https://apps.apple.com/us/app/be-dope/id6841134696">Pre-order on the App Store</a>
-  <div class="give"><strong>We give back.</strong> Every member's first month of Dope+ goes to GRACE Marketplace and Family Promise of Gainesville.</div>
-</main>
-<footer>
-  <a href="mailto:bedope.app@gmail.com">Support: bedope.app@gmail.com</a>
-  <a href="https://docs.google.com/document/d/e/2PACX-1vTRn4g3LIfo4QxKb7gLHHYmwSGr_nFREbaY_iBdhcC9UiivUM6WJo1I94ltErKbgj8IC3-hTQbjIDNw/pub">Privacy Policy</a>
-  <a href="https://instagram.com/bedope.app">Instagram</a>
-  <span>© 2026 Chase Healey</span>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#050705}
+a{color:#6EFF3C}a:hover{color:#9DFF7F}
+html{scroll-behavior:smooth}
+.earth{--ew:max(100vw,700px);position:absolute;left:50%;top:calc(60% - var(--ew) * 0.715);width:var(--ew);height:auto;transform:translateX(-50%);mix-blend-mode:screen;pointer-events:none;user-select:none;animation:earthDrift 26s ease-in-out infinite alternate;will-change:transform}
+@keyframes earthDrift{from{transform:translateX(-50%) translateY(0) scale(1)}to{transform:translateX(-50%) translateY(-12px) scale(1.035)}}
+.rv{opacity:0;transform:translate3d(0,34px,0);transition:opacity 1.2s cubic-bezier(.2,.7,.2,1),transform 1.2s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none}
+.bgl{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0;-webkit-mask-image:linear-gradient(rgba(0,0,0,0),#000 16%,#000 84%,rgba(0,0,0,0));mask-image:linear-gradient(rgba(0,0,0,0),#000 16%,#000 84%,rgba(0,0,0,0))}
+.bgl img{position:absolute;left:0;top:-10%;width:100%;height:120%;object-fit:cover;display:block;will-change:transform}
+.bgl.void{background:radial-gradient(55% 35% at 50% 0%,rgba(255,255,255,.045),rgba(255,255,255,0) 70%),#020302}
+.tracker{position:relative;margin-top:72px;padding:clamp(56px,8vw,96px) 24px;text-align:center;border-radius:36px;background:radial-gradient(60% 70% at 50% 0%,rgba(255,255,255,.09),rgba(255,255,255,0) 70%),radial-gradient(40% 40% at 50% 100%,rgba(110,255,60,.08),rgba(110,255,60,0) 70%),rgba(4,5,4,.55);box-shadow:inset 0 1px 0 rgba(255,255,255,.06)}
+.heart{animation:beat 3.2s ease-in-out infinite;transform-origin:center}@keyframes beat{0%,100%{transform:scale(1)}12%{transform:scale(1.06)}24%{transform:scale(1)}}
+.stage{--cw:clamp(132px,15.5vw,228px)}
+.fcard::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:linear-gradient(125deg,rgba(255,255,255,.22),rgba(255,255,255,0) 38%,rgba(255,255,255,0) 70%,rgba(110,255,60,.04));opacity:.55;box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)}
+.fcard{-webkit-box-reflect:below 14px linear-gradient(rgba(0,0,0,0) 72%,rgba(0,0,0,.28))}
+.glowtext{background:linear-gradient(180deg,#FFFFFF 30%,#C9D0D8);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 18px rgba(110,255,60,.35)) drop-shadow(0 6px 18px rgba(0,0,0,.9))}
+.fcard{position:absolute;left:50%;top:50%;width:var(--cw);aspect-ratio:9/19.5;margin:0;padding:0;border:1px solid rgba(217,221,227,.38);border-radius:22px;overflow:hidden;background:#0F140F;cursor:pointer;color:#fff;font:inherit;opacity:0;will-change:transform,opacity;box-shadow:0 30px 80px rgba(0,0,0,.75),0 0 28px rgba(110,255,60,.05);backface-visibility:visible}
+.fcard:focus-visible{outline:2px solid #6EFF3C;outline-offset:3px}
+.fcap{position:absolute;left:0;right:0;bottom:0;padding:34px 12px 12px;display:flex;flex-direction:column;align-items:flex-start;gap:6px;background:linear-gradient(rgba(5,7,5,0),rgba(5,7,5,.94) 55%);text-align:left}
+.ftag{font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#E5E4E2;border:1px solid rgba(229,228,226,.55);border-radius:999px;padding:3px 8px;background:linear-gradient(135deg,rgba(255,255,255,.14),rgba(255,255,255,.03));box-shadow:inset 0 1px 0 rgba(255,255,255,.18);text-shadow:0 0 8px rgba(229,228,226,.25)}
+.fname{font-size:clamp(15px,1.4vw,19px);font-weight:800;letter-spacing:-.02em;line-height:1.1}
+.pwrap{position:absolute;top:0;bottom:0;right:5%;width:min(440px,42vw);display:flex;align-items:center;pointer-events:none;z-index:50}
+.panel{box-sizing:border-box;width:100%;max-height:calc(100% - 140px);overflow:auto;padding:28px;border-radius:28px;border:1px solid rgba(217,221,227,.3);background:rgba(10,13,10,.78);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);transition:opacity .45s ease,transform .45s ease}
+.eyebrow{margin:22px 0 10px;font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#9BA3AE}
+.step{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-top:1px solid rgba(217,221,227,.1);font-size:15px;line-height:1.45;color:#E4E8EC}
+.num{flex:none;width:26px;height:26px;border-radius:50%;border:1px solid #6EFF3C;color:#6EFF3C;font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center}
+.chip{font-size:13px;padding:7px 12px;border-radius:999px;border:1px solid rgba(217,221,227,.28);color:#D9DDE3}
+.ibtn{display:inline-flex;align-items:center;justify-content:center;min-width:44px;height:44px;padding:0 14px;border-radius:999px;border:1px solid rgba(217,221,227,.35);background:rgba(255,255,255,.04);color:#fff;font:600 14px Inter,system-ui,sans-serif;cursor:pointer;text-decoration:none}
+.ibtn{transition:border-color .3s ease,background .3s ease}.ibtn:hover{border-color:rgba(255,255,255,.7);background:rgba(255,255,255,.08)}
+.cta{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 28px;border-radius:999px;border:1px solid rgba(110,255,60,.75);background:linear-gradient(180deg,rgba(110,255,60,.2),rgba(110,255,60,.06));color:#F2FFE9;font:600 16px Inter,system-ui,sans-serif;letter-spacing:-.01em;cursor:pointer;text-decoration:none;box-shadow:inset 0 1px 0 rgba(255,255,255,.14),0 0 22px rgba(110,255,60,.1);transition:background .35s ease,box-shadow .35s ease,transform .35s cubic-bezier(.2,.7,.2,1),border-color .35s ease}
+.cta:hover{color:#FFFFFF;border-color:#6EFF3C;background:linear-gradient(180deg,rgba(110,255,60,.3),rgba(110,255,60,.12));box-shadow:inset 0 1px 0 rgba(255,255,255,.2),0 0 38px rgba(110,255,60,.24);transform:translateY(-1px)}
+.ghost{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;border:1px solid rgba(255,255,255,.22);background:transparent;color:#fff;font:600 15px Inter,system-ui,sans-serif;cursor:pointer;transition:border-color .3s ease,background .3s ease}
+.ghost:hover{border-color:rgba(255,255,255,.6);background:rgba(255,255,255,.04)}
+.navlinks{display:flex;gap:6px}
+.navlinks a{color:#D9DDE3;text-decoration:none;font-size:14px;font-weight:600;padding:12px 12px;border-radius:999px}
+.navlinks a:hover{color:#fff;background:rgba(255,255,255,.06)}
+.sec{position:relative;padding:168px 24px;box-sizing:border-box}
+.sec>.wrap{position:relative;z-index:1}
+.nebbg{position:sticky;top:0;height:100vh;margin-bottom:-100vh;overflow:hidden;pointer-events:none;z-index:0}
+.nebbg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}.neb-t{display:none !important}
+@media (max-aspect-ratio:1/1){.neb-w{display:none !important}.neb-t{display:block !important}}
+.kick::after{content:"";flex:1;max-width:200px;height:1px;background:linear-gradient(90deg,rgba(110,255,60,.55),rgba(110,255,60,0))}
+.accent{color:#6EFF3C;font-style:italic;text-shadow:0 0 28px rgba(110,255,60,.18)}
+.wrap{max-width:1160px;margin:0 auto}
+.kick{margin:0;display:flex;align-items:center;gap:14px;font-size:11px;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:#C4CAD0}
+.kick.c{justify-content:center}.kick.c::before{content:"";flex:1;max-width:120px;height:1px;background:linear-gradient(270deg,rgba(110,255,60,.55),rgba(110,255,60,0))}
+.h2{margin:18px 0 0;font-size:clamp(40px,6.2vw,82px);font-weight:800;letter-spacing:-.048em;line-height:.98;text-wrap:balance}
+.lede{margin:22px 0 0;max-width:560px;font-size:17px;line-height:1.65;color:#8E969F;letter-spacing:-.005em}
+.glass{box-sizing:border-box;border-radius:28px;border:1px solid rgba(255,255,255,.08);background:linear-gradient(180deg,rgba(18,22,18,.62),rgba(6,8,6,.7));backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 40px 90px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.07)}
+.range{width:100%;accent-color:#6EFF3C;height:28px;cursor:pointer}
+.qlabel{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-size:15px;font-weight:600;color:#E4E8EC}
+.qval{font-size:32px;font-weight:800;letter-spacing:-.03em;color:#fff;font-variant-numeric:tabular-nums}
+.yc{aspect-ratio:1;border-radius:9px;border:1px solid rgba(217,221,227,.14);background:rgba(255,255,255,.025);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:600;color:#6F7C71;font-variant-numeric:tabular-nums;transition:background .5s ease,border-color .5s ease,color .5s ease,box-shadow .6s ease,transform .6s cubic-bezier(.2,.7,.2,1)}
+.yc.lost{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.28);color:#C9CED4;transform:scale(.94)}
+.yc.won{background:rgba(110,255,60,.2);border-color:#6EFF3C;color:#E6FFDA;box-shadow:0 0 16px rgba(110,255,60,.28);transform:scale(1.04)}
+@keyframes blink{50%{background:rgba(255,72,72,.04);border-color:rgba(255,92,92,.45)}}
+.ptile{position:relative;flex:1 1 220px;min-width:0;box-sizing:border-box;padding:22px;border-radius:24px;background:rgba(6,10,6,.66);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:inset 0 1px 0 rgba(255,255,255,.06);color:#fff;font:inherit;text-align:left;cursor:pointer;display:flex;flex-direction:column;gap:6px;transition:transform .4s cubic-bezier(.2,.7,.2,1),background .4s ease}
+.ptile:hover{transform:translateY(-3px);background:rgba(14,18,14,.72)}
+.t{width:100%;border-collapse:separate;border-spacing:0;overflow:clip;border-radius:24px;background:rgba(6,10,6,.62);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.07);font-size:15px}
+.t th,.t td{padding:15px 18px;border-bottom:1px solid rgba(217,221,227,.1);text-align:left;color:#E4E8EC}
+.t thead th{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#9BA3AE;background:rgba(255,255,255,.02)}
+.t tbody tr:last-child th,.t tbody tr:last-child td{border-bottom:0}
+.org{flex:1 1 260px;min-width:0;box-sizing:border-box;padding:24px;border-radius:24px;border:1px solid rgba(255,255,255,.07);background:rgba(10,12,10,.5);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:inset 0 1px 0 rgba(255,255,255,.06);transition:border-color .4s ease,background .4s ease}
+.org:hover{border-color:rgba(110,255,60,.28);background:rgba(14,18,14,.6)}
+@media (max-width:700px){.pwrap{top:auto;left:10px;right:10px;bottom:10px;width:auto;height:54%;align-items:flex-end}.panel{max-height:100%;padding:22px;border-radius:24px}.navlinks{display:none}.sec{padding:112px 20px}.yc{font-size:10px;border-radius:7px}}
+@media (prefers-reduced-motion:reduce){.yc.lost{animation:none}html{scroll-behavior:auto}.earth,.heart{animation:none}.rv{opacity:1;transform:none;transition:none}.yc{transition:none !important}}
+</style>
+</helmet>
+<div ref="{{setRoot}}" style="position: relative; background: #050705; color: #FFFFFF; font-family: Inter, system-ui, -apple-system, sans-serif; -webkit-font-smoothing: antialiased">
+
+<nav style="position: fixed; top: 0; left: 0; right: 0; z-index: 60; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 20px; background: linear-gradient(rgba(5,7,5,0.85), rgba(5,7,5,0)); pointer-events: none">
+<a href="#top" aria-label="be dope. home" style="pointer-events: auto; display: block; line-height: 0"><img src="img/8000b61c4567751f16bbcb8bded1fd06.png" alt="be dope." style="width: 84px; height: 84px; display: block"></a>
+<sc-if value="{{loaded}}" hint-placeholder-val="{{ true }}">
+<div style="display: flex; align-items: center; gap: 6px; pointer-events: auto">
+<div class="navlinks"><a href="#plan">Your Dope Plan</a><a href="#mission">Our mission</a><a href="#pricing">Dope+</a></div>
+<a href="https://apps.apple.com/us/app/be-dope/id6841134696" class="ibtn" style="background: #6EFF3C; color: #050705; border-color: #6EFF3C; font-weight: 700; box-shadow: 0 0 18px rgba(110,255,60,0.45)">Download for free</a>
+</div>
+</sc-if>
+<sc-if value="{{loading}}" hint-placeholder-val="{{ false }}">
+<span class="glowtext" style="font-size: clamp(44px, 7vw, 96px); font-weight: 900; letter-spacing: -0.05em; line-height: 1; font-variant-numeric: tabular-nums">{{count}}<span style="font-size: 0.28em; letter-spacing: 0; vertical-align: top; margin-left: 4px">%</span></span>
+</sc-if>
+</nav>
+
+<section id="top" data-r="hero" style="position: relative; height: min(100vh, 960px); min-height: 620px; overflow: hidden; background: #000000">
+<canvas data-r="sky" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%"></canvas>
+<img class="earth" src="img/e38ac2276681c5937ae05e0e21868680.jpg" alt="" aria-hidden="true">
+
+<div data-r="stage" class="stage" style="position: absolute; inset: 0; touch-action: pan-y; user-select: none; -webkit-user-select: none">
+<div data-r="ring" style="position: absolute; inset: 0; transform-style: preserve-3d">
+<button class="fcard" data-card="1" data-i="0" onClick="{{openCard}}" aria-label="Your Dope Plan: see how it works">
+<img src="img/467ce6a05569bffcc9de899c48957e82.jpg" alt="Your Dope Plan: 24 years on your phone, ages 23 to 46" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: center center; background: #000; display: block">
+<span class="fcap"><span class="ftag">Start here</span><span class="fname">Your Dope Plan<span style="color: #6EFF3C">.</span></span></span>
+</button>
+<button class="fcard" data-card="1" data-i="1" onClick="{{openCard}}" aria-label="Dope Score: see how it works">
+<img src="img/64d9b4b3be8eccd756b3af36f30aa48b.jpg" alt="Home screen with a Dope Score of 92 and Above pace" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: center center; background: #000; display: block">
+<span class="fcap"><span class="ftag">Free</span><span class="fname">Dope Score<span style="color: #6EFF3C">.</span></span></span>
+</button>
+<button class="fcard" data-card="1" data-i="2" onClick="{{openCard}}" aria-label="Lock In: see how it works">
+<img src="img/730acdf9e3731360363ae15ec373bf28.jpg" alt="Lock In screen with a 45 minute focus timer" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: center center; background: #000; display: block">
+<span class="fcap"><span class="ftag">Free</span><span class="fname">Lock In<span style="color: #6EFF3C">.</span></span></span>
+</button>
+<button class="fcard" data-card="1" data-i="3" onClick="{{openCard}}" aria-label="Insights: see how it works">
+<img src="img/75a65fea5afbb3cd8cd5ac25932b625d.jpg" alt="Phone Insights with 2h 58m of scrolling today and the app breakdown" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: center center; background: #000; display: block">
+<span class="fcap"><span class="ftag">Free</span><span class="fname">Insights<span style="color: #6EFF3C">.</span></span></span>
+</button>
+<button class="fcard" data-card="1" data-i="4" onClick="{{openCard}}" aria-label="dopa AI: see how it works">
+<img src="img/ce9da85dc7c7ba5d6244471a73eac5e0.jpg" alt="dopa AI page with app intelligence, digital rhythm and more insights" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: center center; background: #000; display: block">
+<span class="fcap"><span class="ftag">Dope+</span><span class="fname">dopa AI<span style="color: #6EFF3C">.</span></span></span>
+</button>
+<button class="fcard" data-card="1" data-i="5" onClick="{{openCard}}" aria-label="Replays: see how it works">
+<img src="img/370f9e18b24fe027526e51c25a398de2.jpg" alt="Circle Replay screen with Week, Month and Year replays" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: center center; background: #000; display: block">
+<span class="fcap"><span class="ftag">Dope+</span><span class="fname">Replays<span style="color: #6EFF3C">.</span></span></span>
+</button>
+<button class="fcard" data-card="1" data-i="6" onClick="{{openCard}}" aria-label="Circles: see how it works">
+<img src="img/007d18dfe19e1ddfb83026af8799edca.jpg" alt="Circles screen with average Dope Score 98 and the podium" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: center center; background: #000; display: block">
+<span class="fcap"><span class="ftag">Free</span><span class="fname">Circles<span style="color: #6EFF3C">.</span></span></span>
+</button>
+<button class="fcard" data-card="1" data-i="7" onClick="{{openCard}}" aria-label="Time reclaimed: see how it works">
+<img src="img/5cddc16512e9de86639bb4cfab48eb30.jpg" alt="Your tier card: Screenager, 2h 2m reclaimed" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: center center; background: #000; display: block">
+<span class="fcap"><span class="ftag">Free</span><span class="fname">Time reclaimed<span style="color: #6EFF3C">.</span></span></span>
+</button>
+<button class="fcard" data-card="1" data-i="8" onClick="{{openCard}}" aria-label="Sleep: see how it works">
+<img src="img/9a3432de00b03d84f57ee6620ef8efdb.jpg" alt="Sleep Insights with a last scroll of 11:44 PM" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: center center; background: #000; display: block">
+<span class="fcap"><span class="ftag">Dope+</span><span class="fname">Sleep<span style="color: #6EFF3C">.</span></span></span>
+</button>
+<button class="fcard" data-card="1" data-i="9" onClick="{{openCard}}" aria-label="Driving: see how it works">
+<img src="img/cec331073850b2a9ff393eee3521a165.jpg" alt="Driving Insights with 29 minutes of phone use while driving" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: center center; background: #000; display: block">
+<span class="fcap"><span class="ftag">Dope+</span><span class="fname">Driving<span style="color: #6EFF3C">.</span></span></span>
+</button>
+<button class="fcard" data-card="1" data-i="10" onClick="{{openCard}}" aria-label="Real Life: see how it works">
+<img src="img/2435d29cc6739da53cec82a1617f0048.jpg" alt="Real life page with events tonight and this week, local deals and your school" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: center center; background: #000; display: block">
+<span class="fcap"><span class="ftag">Free</span><span class="fname">Real Life<span style="color: #6EFF3C">.</span></span></span>
+</button>
+<button class="fcard" data-card="1" data-i="11" onClick="{{openCard}}" aria-label="Give back: see how it works">
+<img src="img/660921d1aa099c123e7b991d775f889b.jpg" alt="Give back page with the live charity counter for Gainesville" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: center center; background: #000; display: block">
+<span class="fcap"><span class="ftag">Dope+</span><span class="fname">Give back<span style="color: #6EFF3C">.</span></span></span>
+</button>
+</div>
+</div>
+
+<div style="position: absolute; left: 0; right: 0; bottom: 5%; z-index: 40; text-shadow: 0 2px 18px rgba(0,0,0,0.95), 0 0 6px rgba(0,0,0,0.8); display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 0 24px; text-align: center; pointer-events: none; transition: opacity .5s ease; opacity: {{introOp}}">
+<h1 style="margin: 0; color: #FFFFFF; font-size: clamp(34px, 5.4vw, 68px); font-weight: 900; letter-spacing: -0.045em; line-height: 1">Real life &gt; Reel life.</h1>
+<p style="margin: 0; max-width: 560px; font-size: clamp(16px, 1.6vw, 19px); line-height: 1.4; font-weight: 500; color: #E4E8EC">the screen time awareness app.</p>
+<p style="margin: 0; font-size: 13px; color: #9BA3AE">drag to explore. tap a feature to see how it works.</p>
+<a href="#plan" style="pointer-events: auto; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px; color: #6EFF3C; text-decoration: none; font-size: 14px; font-weight: 600">scroll for your Dope Plan<svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="#6EFF3C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5l4 4 4-4"></path></svg></a>
+</div>
+
+<div class="pwrap">
+<div class="panel" role="dialog" aria-label="{{f.name}} details" style="opacity: {{pOp}}; transform: {{pTr}}; pointer-events: {{pPE}}">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px">
+<span class="ftag">{{f.tag}}</span>
+<button class="ibtn" onClick="{{close}}" aria-label="Close" style="padding: 0"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 4l10 10M14 4L4 14"></path></svg></button>
+</div>
+<h2 style="margin: 14px 0 0; font-size: clamp(30px, 3.4vw, 44px); font-weight: 800; letter-spacing: -0.035em; line-height: 1">{{f.name}}<span style="color: #6EFF3C">.</span></h2>
+<p style="margin: 12px 0 0; font-size: 17px; line-height: 1.45; color: #B5BCC5">{{f.line}}</p>
+<sc-if value="{{hasImg}}" hint-placeholder-val="{{ true }}">
+<button class="ibtn" onClick="{{showFull}}" style="margin-top: 18px; gap: 8px; background: #6EFF3C; color: #0B0B0B; border-color: #6EFF3C"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#0B0B0B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 6V2h4M14 6V2h-4M2 10v4h4M14 10v4h-4"></path></svg>View full screen</button>
+</sc-if>
+<p class="eyebrow">how to use it</p>
+<sc-for list="{{f.steps}}" as="s" hint-placeholder-count="3">
+<div class="step"><span class="num">{{s.n}}</span><span>{{s.t}}</span></div>
+</sc-for>
+<p class="eyebrow">a closer look</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<sc-for list="{{f.look}}" as="l" hint-placeholder-count="3">
+<span class="chip">{{l.t}}</span>
+</sc-for>
+</div>
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 24px">
+<button class="ibtn" onClick="{{prev}}" aria-label="Previous feature"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3L5 8l5 5"></path></svg></button>
+<span style="font-size: 13px; color: #9BA3AE; font-variant-numeric: tabular-nums">{{pos}}</span>
+<button class="ibtn" onClick="{{next}}" aria-label="Next feature"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3l5 5-5 5"></path></svg></button>
+</div>
+</div>
+</div>
+</section>
+
+<div style="position: relative; background: #000000">
+<div class="nebbg" aria-hidden="true"><img class="neb-w" loading="lazy" decoding="async" src="img/888d6ec8db9894a4eef026d83ef12ba4.jpg" alt=""><img class="neb-t" loading="lazy" decoding="async" src="img/741a3147f53e6c333ecc47d2f60a2b47.jpg" alt=""></div>
+<section id="plan" class="sec" style="background: transparent">
+<div class="wrap">
+<p class="kick">your dope plan</p>
+<h2 class="h2">see what your phone is <span class="accent">on pace to take.</span></h2>
+<p class="lede">the same first step as the app. two questions, then win the years back.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 24px; margin-top: 44px; align-items: stretch">
+
+<div class="glass" style="flex: 1 1 360px; min-width: 0; padding: 30px; display: flex; flex-direction: column; gap: 26px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<label for="ob-age" class="qlabel"><span>how old are you?</span><span class="qval">{{age}}</span></label>
+<input id="ob-age" class="range" type="range" min="1" max="100" step="1" value="{{age}}" onChange="{{setAge}}">
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<label for="ob-hrs" class="qlabel"><span>your daily screen time</span><span class="qval">{{hrsLabel}}</span></label>
+<input id="ob-hrs" class="range" type="range" min="0" max="16" step="0.25" value="{{hrs}}" onChange="{{setHrs}}">
+<p style="margin: 0; font-size: 13px; line-height: 1.5; color: #9BA3AE">not sure? Settings, then Screen Time, shows your daily average.</p>
+</div>
+<sc-if value="{{ob0}}" hint-placeholder-val="{{ true }}">
+<button class="cta" onClick="{{reveal}}" style="align-self: flex-start">See what it costs</button>
+</sc-if>
+<sc-if value="{{obGoal}}" hint-placeholder-val="{{ false }}">
+<div style="display: flex; flex-direction: column; gap: 8px; padding-top: 22px; border-top: 1px solid rgba(217,221,227,0.12)">
+<label for="ob-goal" class="qlabel"><span>now set a daily goal</span><span class="qval" style="color: #6EFF3C">{{goalLabel}}</span></label>
+<input id="ob-goal" class="range" type="range" min="0" max="{{hrs}}" step="0.25" value="{{goal}}" onChange="{{setGoal}}">
+<p style="margin: 0; font-size: 13px; line-height: 1.5; color: #9BA3AE">slide it down and watch the years come back.</p>
+</div>
+</sc-if>
+<sc-if value="{{ob1}}" hint-placeholder-val="{{ false }}">
+<button class="cta" onClick="{{lockIn}}" style="align-self: flex-start">Lock it in</button>
+</sc-if>
+<sc-if value="{{ob2}}" hint-placeholder-val="{{ false }}">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px">
+<a class="cta" href="https://apps.apple.com/us/app/be-dope/id6841134696">Enter be dope.</a>
+<button class="ghost" onClick="{{restart}}">Start over</button>
+</div>
+</sc-if>
+</div>
+
+<div class="glass" style="flex: 1.3 1 420px; min-width: 0; padding: 30px; display: flex; flex-direction: column; gap: 18px">
+<div>
+<p style="margin: 0; font-size: clamp(26px, 3vw, 36px); font-weight: 800; letter-spacing: -0.03em; line-height: 1.08">{{head}}</p>
+<p style="margin: 8px 0 0; font-size: 16px; color: #B5BCC5">{{sub}}</p>
+</div>
+<div role="img" aria-label="{{gridLabel}}" style="display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); gap: 6px">
+<sc-for list="{{cells}}" as="c" hint-placeholder-count="60">
+<div class="{{c.cls}}" aria-hidden="true" style="transition-delay: {{c.d}}">{{c.age}}</div>
+</sc-for>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 16px; font-size: 13px; color: #B5BCC5">
+<span style="display: inline-flex; align-items: center; gap: 8px"><span style="width: 12px; height: 12px; border-radius: 4px; border: 1px solid rgba(255,255,255,0.28); background: rgba(255,255,255,0.1)"></span>years on your phone</span>
+<span style="display: inline-flex; align-items: center; gap: 8px"><span style="width: 12px; height: 12px; border-radius: 4px; border: 1px solid #6EFF3C; background: rgba(110,255,60,0.3)"></span>years won back</span>
+<span style="color: #8A939E">each square is one year of your life, based on 16 waking hours a day.</span>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="mission" class="sec" style="background: transparent">
+<div class="wrap">
+<p class="kick">our mission</p>
+<h2 class="h2" style="max-width: 900px">we want everyone to <span class="accent">be dope.</span></h2>
+<div class="glass" style="margin-top: 40px; max-width: 780px; padding: clamp(26px, 4vw, 44px); border-color: rgba(217,221,227,0.32)">
+<p style="margin: 0; font-size: clamp(24px, 2.6vw, 30px); font-weight: 800; letter-spacing: -0.02em; color: #FFFFFF">a note from the founder<span style="color: #6EFF3C">.</span></p>
+<p style="margin: 18px 0 0; font-size: 18px; line-height: 1.6; color: #D9DDE3">i started be dope. in my college apartment to bring awareness to something almost all of us deal with today: excessive screen time.</p>
+<p style="margin: 16px 0 0; font-size: 18px; line-height: 1.6; color: #D9DDE3">we'll never lock you out of your apps. be dope. shows you where your time goes, good or bad, and gives you ways to take it back and put it toward what matters.</p>
+<p style="margin: 16px 0 0; font-size: 18px; line-height: 1.6; color: #D9DDE3">your first month of Dope+ goes to GRACE Marketplace and Family Promise of Gainesville. after that, get your friends on Dope+ and yours is discounted or free.</p>
+<p style="margin: 16px 0 0; font-size: 18px; line-height: 1.6; color: #D9DDE3">let's make a collective effort to use our limited time on this earth for what matters, and enjoy the real things in life.</p>
+<p style="margin: 26px 0 0; font-size: 26px; font-weight: 800; letter-spacing: -0.03em; color: #FFFFFF">be dope<span style="color: #6EFF3C">.</span></p>
+<p style="margin: 4px 0 0; font-size: 18px; color: #9BA3AE">- chase</p>
+</div>
+
+<div class="tracker">
+<p class="kick c" style="color: #CFE9C2">gainesville give back</p>
+<p style="margin: 22px auto 0; max-width: 760px; font-size: clamp(30px, 4.4vw, 54px); font-weight: 800; letter-spacing: -0.045em; line-height: 1.02; text-wrap: balance">your first month of Dope+ goes to people <span class="accent">without a home.</span></p>
+<div style="margin-top: clamp(40px, 6vw, 64px); display: flex; flex-direction: column; align-items: center; gap: 14px">
+<svg class="heart" width="84" height="77" viewBox="0 0 72 66" fill="none" aria-hidden="true"><path d="M36 62C14 47 4 35 4 21 4 11 12 4 21 4c6.5 0 11.5 3.5 15 9 3.5-5.5 8.5-9 15-9 9 0 17 7 17 17 0 14-10 26-32 41z" stroke="#6EFF3C" stroke-width="2.4" fill="rgba(110,255,60,0.06)"></path><text x="36" y="38" text-anchor="middle" font-family="Inter, sans-serif" font-size="14" font-weight="800" fill="#FFFFFF">352</text></svg>
+<span data-count="0" data-pre="$" style="font-size: clamp(84px, 15vw, 188px); font-weight: 800; letter-spacing: -0.06em; line-height: 0.9; font-variant-numeric: tabular-nums; color: #FFFFFF; text-shadow: 0 0 60px rgba(255,255,255,0.12)">$0.00</span>
+<p style="margin: 6px 0 0; font-size: 13px; font-weight: 600; letter-spacing: 0.28em; text-transform: uppercase; color: #9AA2AB">given to charity so far</p>
+<p style="margin: 0; font-size: 15px; color: #6F7881">it starts with our first members.</p>
+</div>
+<p style="margin: clamp(36px, 5vw, 52px) auto 0; max-width: 560px; font-size: 16px; line-height: 1.65; color: #8E969F">after Apple's fee, 24 cents covers our operating costs and the other $4 of every member's first month goes straight to two Gainesville nonprofits. the exact split is posted with every gift.</p>
+</div>
+
+<div class="glass" style="margin-top: 16px; padding: clamp(24px, 3.4vw, 36px)">
+<p class="kick">where your first month goes</p>
+<div style="margin-top: 18px; display: flex; flex-direction: column">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 14px 0; border-bottom: 1px solid rgba(217,221,227,0.12)">
+<span style="font-size: 17px; color: #E4E8EC">your first month of Dope+</span>
+<span style="font-size: 22px; font-weight: 800; font-variant-numeric: tabular-nums" data-count="4.99" data-pre="$">$4.99</span>
+</div>
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 14px 0; border-bottom: 1px solid rgba(217,221,227,0.12)">
+<span style="font-size: 17px; color: #E4E8EC">Apple's App Store fee (15%)</span>
+<span style="font-size: 22px; font-weight: 800; color: #9BA3AE; font-variant-numeric: tabular-nums" data-count="0.75" data-pre="&#8722;$">&#8722;$0.75</span>
+</div>
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 14px 0; border-bottom: 1px solid rgba(217,221,227,0.12)">
+<span style="font-size: 17px; color: #E4E8EC">our servers and operating costs</span>
+<span style="font-size: 22px; font-weight: 800; color: #9BA3AE; font-variant-numeric: tabular-nums" data-count="0.24" data-pre="&#8722;$">&#8722;$0.24</span>
+</div>
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 18px 0 4px">
+<span style="font-size: 19px; font-weight: 800; color: #FFFFFF">goes to Gainesville<span style="color: #6EFF3C">.</span></span>
+<span class="accent" style="font-size: clamp(34px, 4vw, 44px); font-weight: 900; letter-spacing: -0.03em; font-variant-numeric: tabular-nums" data-count="4.00" data-pre="$">$4.00</span>
+</div>
+</div>
+<p style="margin: 14px 0 0; font-size: 14px; line-height: 1.55; color: #9BA3AE">split between GRACE Marketplace and Family Promise of Gainesville, with the exact split posted with every gift. shown for the monthly plan.</p>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 16px; margin-top: 16px">
+<div class="org">
+<p style="margin: 0; font-size: 22px; font-weight: 800; letter-spacing: -0.02em">GRACE Marketplace<span style="color: #6EFF3C">.</span></p>
+<p style="margin: 8px 0 0; font-size: 15px; line-height: 1.5; color: #B5BCC5">Gainesville's center for people experiencing homelessness: shelter, meals and a path to housing.</p>
+</div>
+<div class="org">
+<p style="margin: 0; font-size: 22px; font-weight: 800; letter-spacing: -0.02em">Family Promise of Gainesville<span style="color: #6EFF3C">.</span></p>
+<p style="margin: 8px 0 0; font-size: 15px; line-height: 1.5; color: #B5BCC5">helps families with kids who are facing homelessness get back into a home of their own.</p>
+</div>
+<div class="org" style="display: flex; flex-direction: column; justify-content: center">
+<p style="margin: 0; font-size: 22px; font-weight: 800; letter-spacing: -0.02em">started in a college apartment<span style="color: #6EFF3C">.</span></p>
+<p style="margin: 8px 0 0; font-size: 15px; line-height: 1.5; color: #B5BCC5">built in Gainesville, for the 352 and everyone past it.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="pricing" class="sec" style="background: transparent">
+<div class="bgl void" aria-hidden="true"></div>
+<div class="wrap">
+<div style="text-align: center; display: flex; flex-direction: column; align-items: center">
+<p class="kick">dope+</p>
+<h2 class="h2">pick your <span class="accent">plan.</span></h2>
+<p class="lede" style="text-align: center">Dope+ is the future of screen time analytics.</p>
+<p style="margin: 22px 0 0; display: inline-flex; align-items: center; gap: 10px; padding: 12px 20px; border-radius: 999px; border: 1px solid rgba(110,255,60,0.45); background: rgba(110,255,60,0.06); font-size: 16px; line-height: 1.4; color: #FFFFFF; font-weight: 600"><svg width="18" height="18" viewBox="0 0 22 22" fill="none" stroke="#6EFF3C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11.5l4 4 8-9"></path></svg>the core of be dope. is free, with ads. Dope+ is optional.</p>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 14px; margin-top: 44px">
+<sc-for list="{{plans}}" as="p" hint-placeholder-count="3">
+<button class="ptile" onClick="{{p.pick}}" aria-pressed="{{p.pressed}}" style="border: {{p.bd}}">
+<span style="display: flex; justify-content: space-between; align-items: center; gap: 10px; font-size: 14px; font-weight: 700; color: #D9DDE3">{{p.name}}<sc-if value="{{p.badge}}" hint-placeholder-val="{{ false }}"><span style="font-size: 10px; letter-spacing: 0.12em; padding: 4px 9px; border-radius: 999px; background: #6EFF3C; color: #0B0B0B">BEST VALUE</span></sc-if></span>
+<span style="font-size: 34px; font-weight: 800; letter-spacing: -0.03em">{{p.price}}<span style="font-size: 15px; font-weight: 500; color: #9BA3AE">{{p.per}}</span>{{p.big2}}</span>
+<span style="font-size: 14px; color: #B5BCC5">{{p.note}}</span>
+</button>
+</sc-for>
+</div>
+
+<sc-if value="{{friendsOpen}}" hint-placeholder-val="{{ false }}">
+<div style="display: flex; flex-wrap: wrap; gap: 14px; margin-top: 18px">
+<div class="org"><p style="margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #6EFF3C">1 friend</p><p style="margin: 8px 0 0; font-size: 22px; font-weight: 800">Dope+ for $2.49/mo<span style="color: #6EFF3C">.</span></p><p style="margin: 8px 0 0; font-size: 15px; line-height: 1.5; color: #B5BCC5">one friend on Dope+ with your code takes half off yours.</p></div>
+<div class="org"><p style="margin: 0; font-size: 13px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #6EFF3C">2 friends</p><p style="margin: 8px 0 0; font-size: 22px; font-weight: 800">Dope+ for free<span style="color: #6EFF3C">.</span></p><p style="margin: 8px 0 0; font-size: 15px; line-height: 1.5; color: #B5BCC5">two friends on Dope+ and yours costs nothing.</p></div>
+<p style="flex: 1 1 100%; margin: 0; font-size: 13px; line-height: 1.5; color: #8A939E">your code is your username. a friend counts from their second paid month, since their first month goes to Gainesville. free trials don't count.</p>
+</div>
+</sc-if>
+
+<div style="margin-top: 40px; overflow-x: auto">
+<table class="t" style="width: 100%; min-width: 520px">
+<thead><tr><th scope="col" style="width: 56%">free vs Dope+</th><th scope="col" style="width: 22%; text-align: center; color: #B5BCC5; font-size: 14px; letter-spacing: 0; text-transform: none">Free</th><th scope="col" style="width: 22%; text-align: center; color: #FFFFFF; font-size: 14px; letter-spacing: 0; text-transform: none">Dope<span style="color: #6EFF3C">+</span></th></tr></thead>
+<tbody>
+<tr><th scope="row" style="font-weight: 500">No ads</th><td style="text-align: center; color: #5E6670" aria-label="not included">&#8212;</td><td style="text-align: center"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="#6EFF3C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="included"><path d="M5 11.5l4 4 8-9"></path></svg></td></tr>
+<tr><th scope="row" style="font-weight: 500">Dope Score, Lock In, badges and tiers</th><td style="text-align: center"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="#D9DDE3" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="included"><path d="M5 11.5l4 4 8-9"></path></svg></td><td style="text-align: center"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="#6EFF3C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="included"><path d="M5 11.5l4 4 8-9"></path></svg></td></tr>
+<tr><th scope="row" style="font-weight: 500">Phone and Mac insights</th><td style="text-align: center"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="#D9DDE3" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="included"><path d="M5 11.5l4 4 8-9"></path></svg></td><td style="text-align: center"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="#6EFF3C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="included"><path d="M5 11.5l4 4 8-9"></path></svg></td></tr>
+<tr><th scope="row" style="font-weight: 500">Circles</th><td style="text-align: center; color: #B5BCC5; font-weight: 600">1</td><td style="text-align: center; color: #6EFF3C; font-size: 22px; font-weight: 800" aria-label="unlimited">&#8734;</td></tr>
+<tr><th scope="row" style="font-weight: 500">Dopa AI &#183; live screen time analytics</th><td style="text-align: center; color: #5E6670" aria-label="not included">&#8212;</td><td style="text-align: center"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="#6EFF3C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="included"><path d="M5 11.5l4 4 8-9"></path></svg></td></tr>
+<tr><th scope="row" style="font-weight: 500">Week Replays</th><td style="text-align: center; color: #B5BCC5; font-weight: 600">2 free</td><td style="text-align: center"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="#6EFF3C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="included"><path d="M5 11.5l4 4 8-9"></path></svg></td></tr>
+<tr><th scope="row" style="font-weight: 500">Month and Year Replays</th><td style="text-align: center; color: #5E6670" aria-label="not included">&#8212;</td><td style="text-align: center"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="#6EFF3C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="included"><path d="M5 11.5l4 4 8-9"></path></svg></td></tr>
+<tr><th scope="row" style="font-weight: 500">Sleep insights</th><td style="text-align: center; color: #5E6670" aria-label="not included">&#8212;</td><td style="text-align: center"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="#6EFF3C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="included"><path d="M5 11.5l4 4 8-9"></path></svg></td></tr>
+<tr><th scope="row" style="font-weight: 500">Driving insights</th><td style="text-align: center; color: #5E6670" aria-label="not included">&#8212;</td><td style="text-align: center"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="#6EFF3C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="included"><path d="M5 11.5l4 4 8-9"></path></svg></td></tr>
+<tr><th scope="row" style="font-weight: 500">Personal calendar insights</th><td style="text-align: center; color: #5E6670" aria-label="not included">&#8212;</td><td style="text-align: center"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="#6EFF3C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="included"><path d="M5 11.5l4 4 8-9"></path></svg></td></tr>
+</tbody>
+</table>
+</div>
+
+<div style="margin-top: 48px; padding: 8px 0">
+<p class="kick">our purpose</p>
+<p style="margin: 16px 0 0; max-width: 900px; font-size: clamp(28px, 3.8vw, 44px); font-weight: 800; letter-spacing: -0.03em; line-height: 1.15; color: #FFFFFF">Help people reclaim their time, focus on their goals and live the life they're always scrolling through.</p>
+</div>
+
+<div style="display: flex; flex-direction: column; align-items: center; gap: 10px; margin-top: 44px; text-align: center">
+<a class="cta" href="https://apps.apple.com/us/app/be-dope/id6841134696">Download on the App Store</a>
+<p style="margin: 0; font-size: 13px; color: #8A939E">out now on iPhone</p>
+<img src="img/8000b61c4567751f16bbcb8bded1fd06.png" alt="be dope." style="margin-top: 48px; width: clamp(200px, 28vw, 320px); height: auto; display: block">
+</div>
+</div>
+</section>
+
+<footer style="position: relative; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 24px; padding: 28px 20px 40px; border-top: 1px solid rgba(217,221,227,0.12); font-size: 14px">
+<a href="https://www.instagram.com/bedope.app/" style="color: #9BA3AE; text-decoration: none">@bedope.app</a>
+<a href="mailto:bedope.app@gmail.com" style="color: #9BA3AE; text-decoration: none">bedope.app@gmail.com</a>
+<a href="https://docs.google.com/document/d/e/2PACX-1vTRn4g3LIfo4QxKb7gLHHYmwSGr_nFREbaY_iBdhcC9UiivUM6WJo1I94ltErKbgj8IC3-hTQbjIDNw/pub" style="color: #9BA3AE; text-decoration: none">Privacy</a>
+<a href="mailto:bedope.app@gmail.com?subject=be%20dope.%20support" style="color: #9BA3AE; text-decoration: none">Support</a>
 </footer>
+</div>
+
+<sc-if value="{{fullOn}}" hint-placeholder-val="{{ false }}">
+<div role="dialog" aria-label="{{f.name}} full screen" onClick="{{closeFull}}" style="position: fixed; inset: 0; z-index: 300; background: rgba(3,5,3,0.94); display: flex; align-items: center; justify-content: center; padding: 16px; box-sizing: border-box; cursor: zoom-out">
+<img src="{{fullImg}}" alt="{{f.name}} screen in the be dope. app" style="max-height: 100%; max-width: 100%; object-fit: contain; border-radius: 28px; border: 1px solid rgba(217,221,227,0.3); box-shadow: 0 30px 90px rgba(110,255,60,0.18)">
+<button class="ibtn" onClick="{{closeFull}}" aria-label="Close full screen" style="position: absolute; top: 16px; right: 16px; padding: 0; background: rgba(10,13,10,0.8)"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 4l10 10M14 4L4 14"></path></svg></button>
+</div>
+</sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":4400}}'>
+class Component extends DCLogic {
+  feats() {
+    if (!this._feats) this._feats = [{"name": "Your Dope Plan", "tag": "Start here", "line": "see how many years your phone is on pace to take. then win them back.", "steps": [{"n": "1", "t": "tell us your age and your real screen time."}, {"n": "2", "t": "watch the years add up, out to 60 years of your life."}, {"n": "3", "t": "set a daily goal and watch those years turn green."}], "look": [{"t": "years on your phone"}, {"t": "live goal slider"}, {"t": "won-back years in green"}]}, {"name": "Dope Score", "tag": "Free", "line": "one number for how you're pacing against your own daily goal.", "steps": [{"n": "1", "t": "set a daily screen time goal that feels right for you."}, {"n": "2", "t": "check the ring through the day. 80 means you're on pace."}, {"n": "3", "t": "tap the ring to flip through scroll time, predicted time, total time and time reclaimed."}], "look": [{"t": "80 = on pace, 90+ glows green"}, {"t": "Dope Streak: days at 80+"}, {"t": "paying never changes your score"}]}, {"name": "Lock In", "tag": "Free", "line": "focus sessions that never count against you.", "steps": [{"n": "1", "t": "pick timer or stopwatch and hit Lock In."}, {"n": "2", "t": "pair it with Focus to quiet your notifications."}, {"n": "3", "t": "log the time toward a goal: an exam, your season, a side hustle."}], "look": [{"t": "recent sessions with scroll time"}, {"t": "optional Lock In Score"}, {"t": "never pauses when you switch apps"}]}, {"name": "Insights", "tag": "Free", "line": "where your time actually goes, app by app.", "steps": [{"n": "1", "t": "switch between Day, Week, Month and Year."}, {"n": "2", "t": "drag across the chart to see any moment."}, {"n": "3", "t": "switch sources: Phone, Mac, Sleep, Driving, Calendar."}], "look": [{"t": "scroll vs total switch"}, {"t": "every app in the breakdown"}, {"t": "Mac kept separate from your phone"}]}, {"name": "dopa AI", "tag": "Dope+", "line": "the smartest screen time AI. no chat, just your patterns.", "steps": [{"n": "1", "t": "open it from any Insights page."}, {"n": "2", "t": "see which apps get you first and which are hardest to leave."}, {"n": "3", "t": "tap any insight for the bigger numbers."}], "look": [{"t": "your apps, ranked"}, {"t": "digital rhythm"}, {"t": "Dopa's Take for sleep and driving"}]}, {"name": "Replays", "tag": "Dope+", "line": "your week, month and year in screen time. wrapped.", "steps": [{"n": "1", "t": "open Replays from the You page."}, {"n": "2", "t": "tap through your scroll time, top apps, Dope Score and time reclaimed."}, {"n": "3", "t": "share the card at the end."}], "look": [{"t": "Sunday recap at 12 PM"}, {"t": "create your own Replay"}, {"t": "Mac, Sleep, Driving and Calendar Replays"}]}, {"name": "Circles", "tag": "Free", "line": "compete with friends on Dope Score. never raw screen time.", "steps": [{"n": "1", "t": "create a circle and invite friends from your contacts."}, {"n": "2", "t": "climb the weekly podium."}, {"n": "3", "t": "check Wins and Circle history for the all-time records."}], "look": [{"t": "only Dope Score and time reclaimed are shared"}, {"t": "weekly podium"}, {"t": "1 circle free"}]}, {"name": "Time reclaimed", "tag": "Free", "line": "every minute you won back, all in one place.", "steps": [{"n": "1", "t": "beat your daily goal."}, {"n": "2", "t": "see your total for the day, week, month, year or all time."}, {"n": "3", "t": "share your card."}], "look": [{"t": "If you keep this up"}, {"t": "share card"}, {"t": "week-by-week chart"}]}, {"name": "Sleep", "tag": "Dope+", "line": "see how your last scroll hits your sleep.", "steps": [{"n": "1", "t": "connect your watch through Apple Health."}, {"n": "2", "t": "check your Last Scroll each morning."}, {"n": "3", "t": "open dopa AI for time to fall asleep and first REM."}], "look": [{"t": "last scroll time"}, {"t": "phone in bed"}, {"t": "first pickup after waking"}]}, {"name": "Driving", "tag": "Dope+", "line": "phone use behind the wheel, caught automatically.", "steps": [{"n": "1", "t": "nothing to set up. your iPhone's motion data spots drives."}, {"n": "2", "t": "pair with Focus and choose which notifications come through."}, {"n": "3", "t": "check your top apps while driving."}], "look": [{"t": "detected automatically"}, {"t": "Phone-Down Streak"}, {"t": "Pair with Focus"}]}, {"name": "Real Life", "tag": "Free", "line": "things to do tonight, instead of scrolling.", "steps": [{"n": "1", "t": "open Real Life from the You page."}, {"n": "2", "t": "browse what's happening near you tonight and this week."}, {"n": "3", "t": "grab deals from local sponsors."}], "look": [{"t": "live events from SeatGeek"}, {"t": "deals and sponsors"}, {"t": "home games for your school"}]}, {"name": "Give back", "tag": "Dope+", "line": "your first month of Dope+ helps people experiencing homelessness in Gainesville.", "steps": [{"n": "1", "t": "start Dope+."}, {"n": "2", "t": "$4 of your first paid month goes to GRACE Marketplace and Family Promise of Gainesville."}, {"n": "3", "t": "watch the live counter climb as people join."}], "look": [{"t": "live charity counter"}, {"t": "GRACE Marketplace"}, {"t": "Family Promise of Gainesville"}]}];
+    return this._feats;
+  }
+  imgs() {
+    return { 0: 'img/467ce6a05569bffcc9de899c48957e82.jpg', 1: 'img/37465eae1ecd48112080dcfc12736f86.jpg', 2: 'img/730acdf9e3731360363ae15ec373bf28.jpg', 3: 'img/75a65fea5afbb3cd8cd5ac25932b625d.jpg', 4: 'img/ce9da85dc7c7ba5d6244471a73eac5e0.jpg', 5: 'img/370f9e18b24fe027526e51c25a398de2.jpg', 6: 'img/007d18dfe19e1ddfb83026af8799edca.jpg', 7: 'img/5cddc16512e9de86639bb4cfab48eb30.jpg', 8: 'img/9a3432de00b03d84f57ee6620ef8efdb.jpg', 9: 'img/cec331073850b2a9ff393eee3521a165.jpg', 10: 'img/2435d29cc6739da53cec82a1617f0048.jpg', 11: 'img/660921d1aa099c123e7b991d775f889b.jpg' };
+  }
+  fmt(h) {
+    const m = Math.round(h * 60), hh = Math.floor(m / 60), mm = m % 60;
+    return hh ? (mm ? hh + 'h ' + mm + 'm' : hh + 'h') : mm + 'm';
+  }
+  renderVals() {
+    if (!this._bound) {
+      this._bound = true;
+      this.openCard = this.openCard.bind(this);
+      this.close = this.close.bind(this);
+      this.prev = () => { if (this.sel != null) this.open((this.sel + this.feats().length - 1) % this.feats().length); };
+      this.next = () => { if (this.sel != null) this.open((this.sel + 1) % this.feats().length); };
+      this._setRoot = (el) => { this.root = el; };
+      this.showFull = () => { const i = this.sel != null ? this.sel : this.lastSel; if (this.imgs()[i]) this.setState({ full: i }); };
+      this.closeFull = (e) => { if (e && e.stopPropagation) e.stopPropagation(); this.setState({ full: null }); };
+      this.setAge = (e) => this.setState({ age: Number(e.target.value) });
+      this.setHrs = (e) => { const h = Number(e.target.value); const g = (this.state && this.state.goal) != null ? this.state.goal : null; this.setState({ hrs: h, goal: g == null ? null : Math.min(g, h) }); };
+      this.setGoal = (e) => this.setState({ goal: Number(e.target.value) });
+      this.reveal = () => this.setState({ ob: 1 });
+      this.lockIn = () => this.setState({ ob: 2 });
+      this.restart = () => this.setState({ ob: 0, goal: null });
+      this.toggleNote = () => this.setState({ note: !(this.state && this.state.note) });
+      this._plans = {};
+      ['month', 'year', 'friends'].forEach((k) => { this._plans[k] = () => this.setState({ plan: k }); });
+    }
+    const st = this.state || {};
+    const F = this.feats();
+    const sel = st.sel == null ? null : st.sel;
+    if (sel != null) this.lastSel = sel;
+    const shown = sel != null ? sel : (this.lastSel || 0);
+    const open = sel != null;
+    const loaded = !!st.loaded;
+
+    const age = st.age != null ? st.age : 21;
+    const hrs = st.hrs != null ? st.hrs : 5.5;
+    const goal = Math.max(0, Math.min(hrs, st.goal != null ? st.goal : hrs));
+    const ob = st.ob || 0;
+    const N = Math.max(10, Math.min(60, 100 - age));
+    const lost = Math.min(N, Math.round(N * hrs / 16));
+    const won = ob >= 1 ? Math.min(lost, Math.round(N * (hrs - goal) / 16)) : 0;
+    const cells = [];
+    for (let i = 0; i < N; i++) {
+      let cls = 'yc';
+      if (ob >= 1 && i < lost - won) cls = 'yc lost';
+      else if (ob >= 1 && i < lost) cls = 'yc won';
+      cells.push({ age: age + i, cls: cls, d: (this.reduce ? 0 : i * 16) + 'ms' });
+    }
+    let head, sub;
+    if (ob === 0) { head = 'your next ' + N + ' years.'; sub = 'ages ' + age + ' to ' + (age + N - 1) + '. answer the two questions, then see what it costs.'; }
+    else if (ob === 1) { head = (lost - won) + ((lost - won) === 1 ? ' year' : ' years') + ' on your phone.'; sub = won > 0 ? 'you just won back ' + won + ' ' + (won === 1 ? 'year' : 'years') + '. keep going.' : 'ages ' + age + ' to ' + (age + lost - 1) + '.'; }
+    else { head = 'you just won back ' + won + ' ' + (won === 1 ? 'year' : 'years') + '.'; sub = 'put this new time toward your future.'; }
+
+    const planKey = st.plan || 'month';
+    const P = [
+      { k: 'month', name: 'Monthly', price: '$4.99', per: '/mo', big2: '', note: '3-day free trial', badge: false },
+      { k: 'year', name: 'Yearly', price: '$39.99', per: '/yr', big2: '', note: '7-day free trial. about $3.33 a month.', badge: true },
+      { k: 'friends', name: 'With friends', price: '$2.49', per: '/mo or ', big2: 'free', note: 'get friends on Dope+. tap to see how.', badge: false }
+    ];
+    const plans = P.map((p) => ({ ...p, pick: this._plans[p.k], pressed: p.k === planKey ? 'true' : 'false', bd: p.k === planKey ? '2px solid #6EFF3C' : '1px solid rgba(217,221,227,0.25)' }));
+    const notes = { month: 'Monthly: 3-day free trial, then $4.99 a month.', year: 'Yearly: 7-day free trial, then $39.99 a year.', friends: 'With friends: start on Dope+, share your code, and your price drops.' };
+
+    return {
+      setRoot: this._setRoot, openCard: this.openCard, close: this.close, prev: this.prev, next: this.next,
+      f: F[shown], pos: (shown + 1) + ' / ' + F.length,
+      pOp: open ? 1 : 0, pTr: open ? 'translateY(0px)' : 'translateY(24px)', pPE: open ? 'auto' : 'none',
+      loaded: loaded, loading: !loaded,
+      count: String(st.count || 0).padStart(3, '0'),
+      introOp: loaded && !open ? 1 : 0,
+      showFull: this.showFull, closeFull: this.closeFull,
+      hasImg: !!this.imgs()[shown],
+      fullOn: st.full != null && !!this.imgs()[st.full], fullImg: this.imgs()[st.full] || '',
+      age: age, hrs: hrs, goal: goal, hrsLabel: this.fmt(hrs), goalLabel: this.fmt(goal),
+      setAge: this.setAge, setHrs: this.setHrs, setGoal: this.setGoal, reveal: this.reveal, lockIn: this.lockIn, restart: this.restart,
+      ob0: ob === 0, ob1: ob === 1, ob2: ob === 2, obGoal: ob >= 1,
+      cells: cells, head: head, sub: sub,
+      gridLabel: head + ' ' + sub,
+      plans: plans, friendsOpen: planKey === 'friends', planNote: notes[planKey],
+      toggleNote: this.toggleNote, noteOpen: !!st.note, noteRot: st.note ? 'rotate(180deg)' : 'rotate(0deg)'
+    };
+  }
+  componentDidMount() {
+    this.reduce = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+    this.idx = 0; this.vel = 0; this.goal = 0; this.sel = null; this.openK = 0; this.k = [];
+    this.lastInteract = 0; this.dragging = false; this.moved = 0;
+    this.tick = this.tick.bind(this);
+    this.raf = requestAnimationFrame(this.tick);
+    this._scrollT = setTimeout(() => this.setupScroll(), 60);
+  }
+  setupScroll() {
+    if (!this.root || this.reduce || typeof IntersectionObserver === 'undefined') return;
+    const sel = '.sec .kick, .sec .h2, .sec .lede, .sec .glass, .sec .org, .sec .t, .sec .ptile, .tracker, .tracker > *';
+    const els = Array.from(this.root.querySelectorAll(sel));
+    const seen = new Map();
+    els.forEach((el) => {
+      if (el.closest('.tracker') && el.classList.contains('tracker')) return;
+      const par = el.parentElement, n = seen.get(par) || 0;
+      seen.set(par, n + 1);
+      el.style.transitionDelay = Math.min(n, 4) * 90 + 'ms';
+      el.classList.add('rv');
+    });
+    this.io = new IntersectionObserver((entries) => {
+      entries.forEach((en) => {
+        if (!en.isIntersecting) return;
+        const el = en.target;
+        if (el.classList.contains('rv')) el.classList.add('in');
+        if (el.hasAttribute('data-count')) this.countUp(el);
+        this.io.unobserve(el);
+      });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.12 });
+    els.forEach((el) => this.io.observe(el));
+    this.root.querySelectorAll('[data-count]').forEach((el) => this.io.observe(el));
+  }
+  countUp(el) {
+    const to = parseFloat(el.getAttribute('data-count')) || 0;
+    const pre = el.getAttribute('data-pre') || '';
+    const dec = (el.getAttribute('data-count').split('.')[1] || '').length;
+    const t0 = performance.now(), dur = 1400;
+    const step = (now) => {
+      const t = Math.min(1, (now - t0) / dur), e = 1 - Math.pow(1 - t, 3);
+      el.textContent = pre + (to * e).toFixed(dec);
+      if (t < 1) requestAnimationFrame(step);
+    };
+    if (to > 0) requestAnimationFrame(step);
+  }
+  parallax() {
+    if (this.reduce || !this.root) return;
+    if (!this._bgl || !this._bgl.length || !this._bgl[0].isConnected) this._bgl = Array.from(this.root.querySelectorAll('.bgl img'));
+    const vh = window.innerHeight || 800;
+    for (const img of this._bgl) {
+      const r = img.parentElement.getBoundingClientRect();
+      if (r.bottom < -200 || r.top > vh + 200) continue;
+      const off = (r.top + r.height / 2 - vh / 2) * -0.12;
+      img.style.transform = 'translate3d(0,' + off.toFixed(1) + 'px,0)';
+    }
+  }
+  componentWillUnmount() {
+    clearTimeout(this._scrollT);
+    if (this.io) this.io.disconnect();
+    cancelAnimationFrame(this.raf);
+    if (this.unbind) this.unbind();
+  }
+  q(n) { return this.root ? this.root.querySelector('[data-r="' + n + '"]') : null; }
+  cl(v) { return v < 0 ? 0 : v > 1 ? 1 : v; }
+  ease(t) { return t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2; }
+  rel(i, n) { let r = ((i - this.idx) % n + n) % n; if (r > n / 2) r -= n; return r; }
+  open(i) {
+    const n = this.feats().length;
+    this.sel = i; this.goal = this.idx + this.rel(i, n); this.vel = 0;
+    this.setState({ sel: i, full: null });
+  }
+  close() {
+    this.sel = null; this.lastInteract = performance.now();
+    this.setState({ sel: null, full: null });
+  }
+  tapCard(i) {
+    if (this.sel === i && this.imgs()[i]) { this.setState({ full: i }); return; }
+    this.open(i);
+  }
+  cardAt(x, y) {
+    let best = -1, bz = -Infinity;
+    (this.cards || []).forEach((el, i) => {
+      if (Number(el.style.opacity || 0) < 0.08) return;
+      const r = el.getBoundingClientRect();
+      if (x < r.left || x > r.right || y < r.top || y > r.bottom) return;
+      const z = Number(el.style.zIndex || 0);
+      if (z > bz) { bz = z; best = i; }
+    });
+    return best;
+  }
+  openCard(e) {
+    if (performance.now() - (this._tapAt || 0) < 700) return;
+    if (this.moved > 8) return;
+    const el = e && e.currentTarget;
+    const i = el ? Number(el.getAttribute('data-i')) : 0;
+    if (this.sel === i && this.imgs()[i]) { this.setState({ full: i }); return; }
+    this.open(i);
+  }
+  bind(stage) {
+    if (this.boundStage === stage) return;
+    if (this.unbind) this.unbind();
+    this.boundStage = stage;
+    const down = (e) => {
+      this.moved = 0;
+      if (this.sel != null) return;
+      this.dragging = true; this.sx = e.clientX; this.idx0 = this.idx;
+      this.lx = e.clientX; this.lt = performance.now(); this.vel = 0;
+      this.lastInteract = performance.now();
+    };
+    const move = (e) => {
+      if (!this.dragging) return;
+      const dx = e.clientX - this.sx;
+      this.moved = Math.max(this.moved, Math.abs(dx));
+      const unit = (this.cw || 150) * 1.14;
+      const ni = this.idx0 - dx / unit;
+      const now = performance.now(), dt = Math.max(16, now - this.lt);
+      this.vel = (ni - this.idx) * (16 / dt);
+      this.idx = ni; this.lt = now; this.lastInteract = now;
+    };
+    const tap = (e) => {
+      if (this.moved > 8 || !e || e.button > 0) return;
+      const t = e.target;
+      if (t && t.closest && t.closest('.panel, nav, a, input, button:not([data-card])')) return;
+      const r = stage.getBoundingClientRect();
+      if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) return;
+      const i = this.cardAt(e.clientX, e.clientY);
+      if (i < 0) return;
+      this._tapAt = performance.now();
+      this.tapCard(i);
+    };
+    const up = (e) => {
+      if (e && e.type === 'pointerup') tap(e);
+      if (!this.dragging) return;
+      this.dragging = false;
+      this.vel = Math.max(-0.3, Math.min(0.3, this.vel));
+      this.lastInteract = performance.now();
+    };
+    const wheel = (e) => {
+      if (this.sel != null) return;
+      if (Math.abs(e.deltaX) <= Math.abs(e.deltaY)) return;
+      this.idx += e.deltaX * 0.0025;
+      this.vel = 0; this.lastInteract = performance.now();
+    };
+    const click = (e) => {
+      if (this.sel == null || this.moved > 8) return;
+      if (performance.now() - (this._tapAt || 0) < 700) return;
+      if (e.target.closest && e.target.closest('[data-card]')) return;
+      this.close();
+    };
+    stage.addEventListener('pointerdown', down);
+    window.addEventListener('pointermove', move);
+    window.addEventListener('pointerup', up);
+    window.addEventListener('pointercancel', up);
+    stage.addEventListener('wheel', wheel, { passive: true });
+    stage.addEventListener('click', click);
+    this.unbind = () => {
+      stage.removeEventListener('pointerdown', down);
+      window.removeEventListener('pointermove', move);
+      window.removeEventListener('pointerup', up);
+      window.removeEventListener('pointercancel', up);
+      stage.removeEventListener('wheel', wheel);
+      stage.removeEventListener('click', click);
+    };
+  }
+  sky(now, W, H) {
+    const c = this.q('sky');
+    if (!c) return;
+    if (c.clientWidth !== this.sw || c.clientHeight !== this.sh) {
+      const d = Math.min(window.devicePixelRatio || 1, 2);
+      this.sw = c.clientWidth; this.sh = c.clientHeight; this.sd = d;
+      c.width = Math.round(this.sw * d); c.height = Math.round(this.sh * d);
+      this.stars = [];
+      const count = Math.round(this.sw * this.sh / 9000);
+      for (let k = 0; k < count; k++) this.stars.push({ x: Math.random() * this.sw, y: Math.random() * this.sh * 0.9, r: Math.random() * 1.2 + 0.3, p: Math.random() * 6.28, sp: 0.6 + Math.random() });
+    }
+    const g = c.getContext('2d');
+    g.setTransform(this.sd, 0, 0, this.sd, 0, 0);
+    g.clearRect(0, 0, this.sw, this.sh);
+    g.fillStyle = '#FFFFFF';
+    for (const s of this.stars) {
+      g.globalAlpha = 0.3 * (this.reduce ? 0.55 : 0.25 + 0.45 * (0.5 + 0.5 * Math.sin(now * 0.0012 * s.sp + s.p)));
+      g.fillRect(s.x, s.y, s.r * 2, s.r * 2);
+    }
+    g.globalAlpha = 1;
+  }
+  tick(now) {
+    this.raf = requestAnimationFrame(this.tick);
+    this.parallax();
+    if (!this.root) return;
+    if (this.t0 == null) this.t0 = now;
+    const T = this.reduce ? 99999 : now - this.t0;
+    const stage = this.q('stage'), ring = this.q('ring'), hero = this.q('hero');
+    if (!stage || !ring) return;
+    this.bind(stage);
+    const cnt = Math.min(100, Math.floor((1 - Math.pow(1 - this.cl(T / 2400), 2)) * 100));
+    if (cnt !== this.lastCount) { this.lastCount = cnt; this.setState({ count: cnt }); }
+    if (!this.loadedSet && T > 3500) { this.loadedSet = true; this.lastInteract = now; this.setState({ loaded: true }); }
+    if (hero && this.loadedSet && this.sel == null && hero.getBoundingClientRect().bottom < 0) return;
+    const W = stage.clientWidth, H = stage.clientHeight;
+    if (!W || !H) return;
+    const phone = W < 700;
+    this.sky(now, W, H);
+    const P = phone ? 640 : 900;
+    stage.style.perspective = P + 'px';
+    ring.style.perspective = '';
+    if (!this.cards || this.cards.length === 0 || !this.cards[0].isConnected) this.cards = Array.from(ring.querySelectorAll('[data-card]'));
+    const cards = this.cards, n = cards.length;
+    if (!n) return;
+    const cw = cards[0].offsetWidth || 150, ch = cards[0].offsetHeight || 320;
+    this.cw = cw;
+    const R = phone ? 360 : Math.max(620, W * 0.52);
+    const step = cw * 1.06 / R;
+    const open = this.sel != null;
+    if (open) { this.idx += (this.goal - this.idx) * 0.12; }
+    else if (!this.dragging) {
+      this.idx += this.vel; this.vel *= 0.93;
+      if (Math.abs(this.vel) < 0.003 && T > 3500 && now - this.lastInteract > 2500 && !this.reduce) this.idx += 0.0025;
+    }
+    this.openK += ((open ? 1 : 0) - this.openK) * 0.1;
+    const eB = this.ease(this.cl((T - 900) / 1000));
+    const eC = this.ease(this.cl((T - 2300) / 1400));
+    if (!this.reduce && T < 3700 && !this.dragging) this.idx += 0.035 * (1 - eC);
+    const zBase = 0;
+    const bigS = phone ? Math.max(0.84, (H * 0.44) / ch) : Math.max(1, Math.min((H * 0.88) / ch, (W * 0.42) / cw));
+    const D = phone
+      ? { x: 0, y: -H / 2 + 12 + ch * bigS / 2, z: 0, ry: 0, rz: 0, s: bigS }
+      : { x: -W * 0.21, y: 0, z: 0, ry: 0, rz: 0, s: bigS };
+    const L = (a, b, t) => a + (b - a) * t;
+    const Rb = phone ? 210 : Math.min(W * 0.3, 420);
+    const stepB = Math.PI * 2 / n;
+    const sgn = L(1, -1, eC), rr = L(Rb, R, eC), stp = L(stepB, step, eC);
+    const zc = L(-Rb - (phone ? 260 : 420), R - (phone ? 70 : 150), eC);
+    const tilt = L(L(-8, -22, eB), 3, eC) * (1 - this.openK);
+    ring.style.transform = 'rotateX(' + tilt.toFixed(2) + 'deg)';
+    for (let i = 0; i < n; i++) {
+      const ap = this.cl((T - i * 70) / 380);
+      const A = { x: 0, y: (1 - ap) * 80 + (i - n / 2) * -3, z: -700, ry: 0, rz: (i % 2 ? 4 : -4), s: 0.55, o: ap };
+      const ang = this.rel(i, n) * stp;
+      const face = Math.cos(ang);
+      const C = { x: rr * Math.sin(ang), y: 0, z: sgn * rr * face + zc, ry: sgn * ang * 180 / Math.PI, rz: 0, s: L(0.55, 1, eC), o: 1 - eC * this.cl((Math.abs(ang) - 1.1) / 0.3) };
+      const B = C;
+      const p = {};
+      for (const key of ['x', 'y', 'z', 'ry', 'rz', 's', 'o']) p[key] = L(A[key], B[key], eB);
+      const kt = open && i === this.sel ? 1 : 0;
+      this.k[i] = (this.k[i] || 0) + (kt - (this.k[i] || 0)) * 0.12;
+      const k = this.k[i];
+      for (const key of ['x', 'y', 'z', 'ry', 'rz', 's']) p[key] = L(p[key], D[key], k);
+      p.o = L(p.o * (1 - 0.88 * this.openK), 1, k);
+      p.z -= 220 * this.openK * (1 - k);
+      const el = cards[i];
+      el.style.transform = 'translate(-50%, -50%) translate3d(' + p.x.toFixed(1) + 'px,' + p.y.toFixed(1) + 'px,' + p.z.toFixed(1) + 'px) rotateY(' + p.ry.toFixed(2) + 'deg) rotateZ(' + p.rz.toFixed(2) + 'deg) scale(' + p.s.toFixed(3) + ')';
+      el.style.opacity = p.o.toFixed(3);
+      el.style.willChange = k > 0.98 ? 'auto' : 'transform, opacity';
+      el.style.borderRadius = (22 / Math.max(1, p.s)).toFixed(1) + 'px';
+      if (!el._cap) el._cap = el.querySelector('.fcap');
+      if (el._cap) el._cap.style.opacity = ((1 - k) * eC * this.cl((Math.cos(ang) - 0.55) / 0.35)).toFixed(3);
+      const lit = L(0.55 + 0.45 * Math.max(0, Math.abs(face)), 1, k);
+      el.style.filter = lit > 0.995 ? '' : 'brightness(' + lit.toFixed(3) + ')';
+      el.style.zIndex = String(Math.round(p.z + 2000 + k * 3000));
+      el.style.pointerEvents = p.o < 0.08 ? 'none' : 'auto';
+      el.tabIndex = p.o < 0.08 ? -1 : 0;
+    }
+  }
+}
+</script>
 </body>
 </html>
