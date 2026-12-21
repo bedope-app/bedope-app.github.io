@@ -36,6 +36,7 @@ html{scroll-behavior:smooth}
 .glowtext{background:linear-gradient(180deg,#FFFFFF 30%,#C9D0D8);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 18px rgba(110,255,60,.35)) drop-shadow(0 6px 18px rgba(0,0,0,.9))}
 .fcard{position:absolute;left:50%;top:50%;width:var(--cw);aspect-ratio:9/19.5;margin:0;padding:0;border:1px solid rgba(217,221,227,.38);border-radius:22px;overflow:hidden;background:#0F140F;cursor:pointer;color:#fff;font:inherit;opacity:0;will-change:transform,opacity;box-shadow:0 30px 80px rgba(0,0,0,.75),0 0 28px rgba(110,255,60,.05);backface-visibility:visible}
 .fcard:focus-visible{outline:2px solid #6EFF3C;outline-offset:3px}
+.fcover{position:absolute;inset:0;z-index:2;display:flex;align-items:center;justify-content:center;padding:14px;box-sizing:border-box;background:radial-gradient(120% 60% at 50% 115%,rgba(110,255,60,.2),rgba(110,255,60,0) 62%),radial-gradient(90% 50% at 50% -10%,rgba(229,228,226,.08),rgba(0,0,0,0) 60%),#060806;text-align:center;pointer-events:none}.fcover::after{content:"";position:absolute;inset:10px;border-radius:16px;border:1px solid rgba(229,228,226,.12)}.fcov-name{font-size:clamp(20px,2.1vw,30px);font-weight:900;letter-spacing:-.04em;line-height:1.05;color:#fff;text-wrap:balance}
 .fcap{position:absolute;left:0;right:0;bottom:0;padding:34px 12px 12px;display:flex;flex-direction:column;align-items:flex-start;gap:6px;background:linear-gradient(rgba(5,7,5,0),rgba(5,7,5,.94) 55%);text-align:left}
 .ftag{font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#E5E4E2;border:1px solid rgba(229,228,226,.55);border-radius:999px;padding:3px 8px;background:linear-gradient(135deg,rgba(255,255,255,.14),rgba(255,255,255,.03));box-shadow:inset 0 1px 0 rgba(255,255,255,.18);text-shadow:0 0 8px rgba(229,228,226,.25)}
 .fname{font-size:clamp(15px,1.4vw,19px);font-weight:800;letter-spacing:-.02em;line-height:1.1}
@@ -109,50 +110,62 @@ html{scroll-behavior:smooth}
 <div data-r="ring" style="position: absolute; inset: 0; transform-style: preserve-3d">
 <button class="fcard" data-card="1" data-i="0" onClick="{{openCard}}" aria-label="Your Dope Plan: see how it works">
 <img src="img/467ce6a05569bffcc9de899c48957e82.jpg" alt="Your Dope Plan: 24 years on your phone, ages 23 to 46" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: center center; background: #000; display: block">
+<span class="fcover" aria-hidden="true"><span class="fcov-name">Your Dope Plan<span style="color: #6EFF3C">.</span></span></span>
 <span class="fcap"><span class="ftag">Start here</span><span class="fname">Your Dope Plan<span style="color: #6EFF3C">.</span></span></span>
 </button>
 <button class="fcard" data-card="1" data-i="1" onClick="{{openCard}}" aria-label="Dope Score: see how it works">
 <img src="img/282f94901c5ac30e3e4c3b31c5b25bfc.jpg" alt="Home screen with a Dope Score of 87, Above pace, and the Touching Grass tier" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: center center; background: #000; display: block">
+<span class="fcover" aria-hidden="true"><span class="fcov-name">Dope Score<span style="color: #6EFF3C">.</span></span></span>
 <span class="fcap"><span class="ftag">Free</span><span class="fname">Dope Score<span style="color: #6EFF3C">.</span></span></span>
 </button>
 <button class="fcard" data-card="1" data-i="2" onClick="{{openCard}}" aria-label="Lock In: see how it works">
 <img src="img/7acfe760500ef4c6190670a84920fe4d.jpg" alt="Lock In screen with a 45 minute Exam timer and Pair with Focus" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: center center; background: #000; display: block">
+<span class="fcover" aria-hidden="true"><span class="fcov-name">Lock In<span style="color: #6EFF3C">.</span></span></span>
 <span class="fcap"><span class="ftag">Free</span><span class="fname">Lock In<span style="color: #6EFF3C">.</span></span></span>
 </button>
 <button class="fcard" data-card="1" data-i="3" onClick="{{openCard}}" aria-label="Insights: see how it works">
 <img src="img/77c198dacad676bb6ee295d697958de8.jpg" alt="Phone Insights with 1h 3m of scrolling today and the app breakdown" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: center center; background: #000; display: block">
+<span class="fcover" aria-hidden="true"><span class="fcov-name">Insights<span style="color: #6EFF3C">.</span></span></span>
 <span class="fcap"><span class="ftag">Free</span><span class="fname">Insights<span style="color: #6EFF3C">.</span></span></span>
 </button>
 <button class="fcard" data-card="1" data-i="4" onClick="{{openCard}}" aria-label="dopa AI: see how it works">
 <img src="img/153d621e0196e19fcd2149fef7cfe781.jpg" alt="dopa AI page with app intelligence, digital rhythm, app patterns and more insights" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: center center; background: #000; display: block">
+<span class="fcover" aria-hidden="true"><span class="fcov-name">dopa AI<span style="color: #6EFF3C">.</span></span></span>
 <span class="fcap"><span class="ftag">Dope+</span><span class="fname">dopa AI<span style="color: #6EFF3C">.</span></span></span>
 </button>
 <button class="fcard" data-card="1" data-i="5" onClick="{{openCard}}" aria-label="Replays: see how it works">
 <img src="img/fd37b9ffefb51ce51b6a629a11f8d861.jpg" alt="Circle leaderboard with Dope Scores and the Circle Replay Week, Month and Year buttons" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: center center; background: #000; display: block">
+<span class="fcover" aria-hidden="true"><span class="fcov-name">Replays<span style="color: #6EFF3C">.</span></span></span>
 <span class="fcap"><span class="ftag">Dope+</span><span class="fname">Replays<span style="color: #6EFF3C">.</span></span></span>
 </button>
 <button class="fcard" data-card="1" data-i="6" onClick="{{openCard}}" aria-label="Circles: see how it works">
 <img src="img/3afccee717cd3be29dd6a9ce63f783d9.jpg" alt="Circles screen with an average Dope Score of 81, the podium and leaderboard" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: center center; background: #000; display: block">
+<span class="fcover" aria-hidden="true"><span class="fcov-name">Circles<span style="color: #6EFF3C">.</span></span></span>
 <span class="fcap"><span class="ftag">Free</span><span class="fname">Circles<span style="color: #6EFF3C">.</span></span></span>
 </button>
 <button class="fcard" data-card="1" data-i="7" onClick="{{openCard}}" aria-label="Time reclaimed: see how it works">
 <img src="img/5cddc16512e9de86639bb4cfab48eb30.jpg" alt="Your tier card: Screenager, 2h 2m reclaimed" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: center center; background: #000; display: block">
+<span class="fcover" aria-hidden="true"><span class="fcov-name">Time reclaimed<span style="color: #6EFF3C">.</span></span></span>
 <span class="fcap"><span class="ftag">Free</span><span class="fname">Time reclaimed<span style="color: #6EFF3C">.</span></span></span>
 </button>
 <button class="fcard" data-card="1" data-i="8" onClick="{{openCard}}" aria-label="Sleep: see how it works">
 <img src="img/9d4273d78fa08dabee9d5b022fd0b3aa.jpg" alt="Sleep Insights with a last scroll of 12:22 AM and apps after 8 PM" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: center center; background: #000; display: block">
+<span class="fcover" aria-hidden="true"><span class="fcov-name">Sleep<span style="color: #6EFF3C">.</span></span></span>
 <span class="fcap"><span class="ftag">Dope+</span><span class="fname">Sleep<span style="color: #6EFF3C">.</span></span></span>
 </button>
 <button class="fcard" data-card="1" data-i="9" onClick="{{openCard}}" aria-label="Driving: see how it works">
 <img src="img/13f304ceb7db0b196edf8b347958b49e.jpg" alt="Driving Insights with 51 minutes of phone use while driving this week" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: center center; background: #000; display: block">
+<span class="fcover" aria-hidden="true"><span class="fcov-name">Driving<span style="color: #6EFF3C">.</span></span></span>
 <span class="fcap"><span class="ftag">Dope+</span><span class="fname">Driving<span style="color: #6EFF3C">.</span></span></span>
 </button>
 <button class="fcard" data-card="1" data-i="10" onClick="{{openCard}}" aria-label="Real Life: see how it works">
 <img src="img/2435d29cc6739da53cec82a1617f0048.jpg" alt="Real life page with events tonight and this week, local deals and your school" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: center center; background: #000; display: block">
+<span class="fcover" aria-hidden="true"><span class="fcov-name">Real Life<span style="color: #6EFF3C">.</span></span></span>
 <span class="fcap"><span class="ftag">Free</span><span class="fname">Real Life<span style="color: #6EFF3C">.</span></span></span>
 </button>
 <button class="fcard" data-card="1" data-i="11" onClick="{{openCard}}" aria-label="Give back: see how it works">
 <img src="img/747683b880774bbe571cc35de80d0022.jpg" alt="Give back page with the live charity counter for Gainesville" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: center center; background: #000; display: block">
+<span class="fcover" aria-hidden="true"><span class="fcov-name">Give back<span style="color: #6EFF3C">.</span></span></span>
 <span class="fcap"><span class="ftag">Dope+</span><span class="fname">Give back<span style="color: #6EFF3C">.</span></span></span>
 </button>
 </div>
@@ -718,6 +731,10 @@ class Component extends DCLogic {
     const zc = L(-Rb - (phone ? 260 : 420), R - (phone ? 70 : 150), eC);
     const tilt = L(L(-8, -22, eB), 3, eC) * (1 - this.openK);
     ring.style.transform = 'rotateX(' + tilt.toFixed(2) + 'deg)';
+    if (!this.fl) this.fl = [];
+    let front = -1, best = 9;
+    for (let i = 0; i < n; i++) { const r = Math.abs(this.rel(i, n)); if (r < best) { best = r; front = i; } }
+    const flipOn = eC > 0.95;
     for (let i = 0; i < n; i++) {
       const ap = this.cl((T - i * 70) / 380);
       const A = { x: 0, y: (1 - ap) * 80 + (i - n / 2) * -3, z: -700, ry: 0, rz: (i % 2 ? 4 : -4), s: 0.55, o: ap };
@@ -733,14 +750,20 @@ class Component extends DCLogic {
       for (const key of ['x', 'y', 'z', 'ry', 'rz', 's']) p[key] = L(p[key], D[key], k);
       p.o = L(p.o * (1 - 0.88 * this.openK), 1, k);
       p.z -= 220 * this.openK * (1 - k);
+      const ft = open ? (i === this.sel ? 1 : 0) : (flipOn && i === front ? 1 : 0);
+      this.fl[i] = this.reduce ? ft : (this.fl[i] || 0) + (ft - (this.fl[i] || 0)) * 0.09;
+      if (Math.abs(this.fl[i] - ft) < 0.002) this.fl[i] = ft;
+      const f = this.fl[i], back = f > 0.5;
       const el = cards[i];
-      el.style.transform = 'translate(-50%, -50%) translate3d(' + p.x.toFixed(1) + 'px,' + p.y.toFixed(1) + 'px,' + p.z.toFixed(1) + 'px) rotateY(' + p.ry.toFixed(2) + 'deg) rotateZ(' + p.rz.toFixed(2) + 'deg) scale(' + p.s.toFixed(3) + ')';
+      el.style.transform = 'translate(-50%, -50%) translate3d(' + p.x.toFixed(1) + 'px,' + p.y.toFixed(1) + 'px,' + p.z.toFixed(1) + 'px) rotateY(' + (p.ry + 180 * f).toFixed(2) + 'deg) rotateZ(' + p.rz.toFixed(2) + 'deg) scale(' + p.s.toFixed(3) + ')' + (back ? ' scaleX(-1)' : '');
+      if (!el._cov) el._cov = el.querySelector('.fcover');
+      if (el._cov) el._cov.style.visibility = back ? 'hidden' : 'visible';
       el.style.opacity = p.o.toFixed(3);
       el.style.willChange = k > 0.98 ? 'auto' : 'transform, opacity';
       el.style.borderRadius = (22 / Math.max(1, p.s)).toFixed(1) + 'px';
       if (!el._cap) el._cap = el.querySelector('.fcap');
-      if (el._cap) el._cap.style.opacity = ((1 - k) * eC * this.cl((Math.cos(ang) - 0.55) / 0.35)).toFixed(3);
-      const lit = L(0.55 + 0.45 * Math.max(0, Math.abs(face)), 1, k);
+      if (el._cap) el._cap.style.opacity = (back ? (1 - k) * eC * this.cl((Math.cos(ang) - 0.55) / 0.35) : 0).toFixed(3);
+      const lit = L(0.55 + 0.45 * Math.max(0, Math.abs(face)), 1, k) * (0.55 + 0.45 * Math.abs(Math.cos(Math.PI * f)));
       el.style.filter = lit > 0.995 ? '' : 'brightness(' + lit.toFixed(3) + ')';
       el.style.zIndex = String(Math.round(p.z + 2000 + k * 3000));
       el.style.pointerEvents = p.o < 0.08 ? 'none' : 'auto';
