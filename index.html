@@ -22,7 +22,7 @@
 body{margin:0;background:#050705}
 a{color:#6EFF3C}a:hover{color:#9DFF7F}
 html{scroll-behavior:smooth}
-.earth{--ew:max(100vw,700px);position:absolute;left:50%;top:calc(60% - var(--ew) * 0.715);width:var(--ew);height:auto;transform:translateX(-50%);mix-blend-mode:screen;pointer-events:none;user-select:none;animation:earthDrift 26s ease-in-out infinite alternate;will-change:transform}
+.earth{--ew:max(100vw,700px);position:absolute;left:50%;top:calc(60% - var(--ew) * 0.715);width:var(--ew);height:auto;transform:translateX(-50%);mix-blend-mode:screen;opacity:.5;pointer-events:none;user-select:none;animation:earthDrift 26s ease-in-out infinite alternate;will-change:transform}
 @keyframes earthDrift{from{transform:translateX(-50%) translateY(0) scale(1)}to{transform:translateX(-50%) translateY(-12px) scale(1.035)}}
 .rv{opacity:0;transform:translate3d(0,34px,0);transition:opacity 1.2s cubic-bezier(.2,.7,.2,1),transform 1.2s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none}
 .bgl{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0;-webkit-mask-image:linear-gradient(rgba(0,0,0,0),#000 16%,#000 84%,rgba(0,0,0,0));mask-image:linear-gradient(rgba(0,0,0,0),#000 16%,#000 84%,rgba(0,0,0,0))}
@@ -128,7 +128,7 @@ html{scroll-behavior:smooth}
 <span class="fcap"><span class="ftag">Dope+</span><span class="fname">dopa AI<span style="color: #6EFF3C">.</span></span></span>
 </button>
 <button class="fcard" data-card="1" data-i="5" onClick="{{openCard}}" aria-label="Replays: see how it works">
-<img src="img/370f9e18b24fe027526e51c25a398de2.jpg" alt="Circle Replay screen with Week, Month and Year replays" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: center center; background: #000; display: block">
+<img src="img/fd37b9ffefb51ce51b6a629a11f8d861.jpg" alt="Circle leaderboard with Dope Scores and the Circle Replay Week, Month and Year buttons" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: center center; background: #000; display: block">
 <span class="fcap"><span class="ftag">Dope+</span><span class="fname">Replays<span style="color: #6EFF3C">.</span></span></span>
 </button>
 <button class="fcard" data-card="1" data-i="6" onClick="{{openCard}}" aria-label="Circles: see how it works">
@@ -404,7 +404,7 @@ class Component extends DCLogic {
     return this._feats;
   }
   imgs() {
-    return { 0: 'img/467ce6a05569bffcc9de899c48957e82.jpg', 1: 'img/282f94901c5ac30e3e4c3b31c5b25bfc.jpg', 2: 'img/7acfe760500ef4c6190670a84920fe4d.jpg', 3: 'img/77c198dacad676bb6ee295d697958de8.jpg', 4: 'img/153d621e0196e19fcd2149fef7cfe781.jpg', 5: 'img/370f9e18b24fe027526e51c25a398de2.jpg', 6: 'img/3afccee717cd3be29dd6a9ce63f783d9.jpg', 7: 'img/5cddc16512e9de86639bb4cfab48eb30.jpg', 8: 'img/9d4273d78fa08dabee9d5b022fd0b3aa.jpg', 9: 'img/13f304ceb7db0b196edf8b347958b49e.jpg', 10: 'img/2435d29cc6739da53cec82a1617f0048.jpg', 11: 'img/747683b880774bbe571cc35de80d0022.jpg' };
+    return { 0: 'img/467ce6a05569bffcc9de899c48957e82.jpg', 1: 'img/282f94901c5ac30e3e4c3b31c5b25bfc.jpg', 2: 'img/7acfe760500ef4c6190670a84920fe4d.jpg', 3: 'img/77c198dacad676bb6ee295d697958de8.jpg', 4: 'img/153d621e0196e19fcd2149fef7cfe781.jpg', 5: 'img/fd37b9ffefb51ce51b6a629a11f8d861.jpg', 6: 'img/3afccee717cd3be29dd6a9ce63f783d9.jpg', 7: 'img/5cddc16512e9de86639bb4cfab48eb30.jpg', 8: 'img/9d4273d78fa08dabee9d5b022fd0b3aa.jpg', 9: 'img/13f304ceb7db0b196edf8b347958b49e.jpg', 10: 'img/2435d29cc6739da53cec82a1617f0048.jpg', 11: 'img/747683b880774bbe571cc35de80d0022.jpg' };
   }
   fmt(h) {
     const m = Math.round(h * 60), hh = Math.floor(m / 60), mm = m % 60;
